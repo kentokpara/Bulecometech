@@ -1,4 +1,4 @@
-/* BlueCometTech - Main JavaScript */
+/* Bluecometech - Main JavaScript */
 
 (function () {
   'use strict';
@@ -43,7 +43,7 @@
   // ----- Contact form handling -----
   const form = document.getElementById('contact-form');
   const statusEl = document.getElementById('form-success');
-  const defaultRecipient = 'hello@bulecometech.com';
+  const defaultRecipient = 'hello@bluecometech.com';
 
   if (form && statusEl) {
     form.addEventListener('submit', function (e) {

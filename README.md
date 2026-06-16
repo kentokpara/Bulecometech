@@ -1,4 +1,4 @@
-# Bulecometech
+# Bluecometech
 
 IT consulting company that provides IT enablement services, business process
 automation, software development, mobile app development, and more.
@@ -6,7 +6,7 @@ automation, software development, mobile app development, and more.
 ## Project Structure
 
 ```
-Bulecometech/
+Bluecometech/
 ├── index.html        # Main landing page
 ├── css/
 │   └── styles.css    # Site stylesheet
